@@ -1,2 +1,3 @@
 # Demo project
-pushed with plain git push.
+Pushed with plain git push.
+Edited on GitHub.
